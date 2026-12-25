@@ -98,7 +98,8 @@ I am a **Software Development Engineer & AI Systems Specialist**, currently purs
    Focus: Advanced CS, Statistics, Distributed DB
 
 🧩 Algorithmic Mastery:
-   Problems: 400+ Solved in Java (LeetCode & GFG)
+   Problems: 450+ Overall (350+ LeetCode • GFG, CodeChef)
+   Contest: Global Rank 2,211 / 22,230 (Top 10%) — Biweekly 195
    Topics: DP, Graphs, Trees, Heaps, Binary Search
    Certifications: HackerRank Software Engineer
 
@@ -224,21 +225,90 @@ I am a **Software Development Engineer & AI Systems Specialist**, currently purs
 </td>
 </tr>
 
-<!-- 6. CertChain Decentralized Verification -->
+<!-- 6. CertChain 2.0 Decentralized Verification -->
 <tr>
 <td>
-<strong>🔒 CertChain Web3 Verification</strong><br>
+<strong>🔒 CertChain 2.0 Web3 Verification</strong><br>
 <em>Tamper-Proof Academic Credentials</em>
 </td>
 <td>
-• Built a cryptographic certificate verification pipeline anchoring <strong>SHA-256 hashes directly on Ethereum Sepolia</strong>.<br>
-• Enabled instant (&lt;1s), <strong>zero-gas public verification</strong> while cutting on-chain storage costs by 99%.<br>
-• Paired with QR-coded PDF generation and AES-256 encrypted IPFS decentralized backups.
+• Upgraded cryptographic certificate verification anchoring <strong>SHA-256 hashes on Ethereum</strong> with institution approval governance and live RBAC (<code>admin</code>, <code>issuer</code>, <code>reviewer</code>).<br>
+• 10-min signed PDF preview tokens, QR-coded verification, privacy controls &amp; CSV audit export.<br>
+• AES-256-GCM encrypted IPFS backup storage with automatic SHA-256 integrity checks.
 </td>
 <td>
 <code>Solidity</code> <code>Ethereum</code> <code>Ethers.js</code> <code>React</code> <code>Node.js</code> <code>IPFS</code><br><br>
-<a href="https://certchain-deploy.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=vercel&logoColor=07090e"/></a>
-<a href="https://github.com/VivekShukla-2504/CERTCHAIN"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+<a href="https://certchain-2-0.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=vercel&logoColor=07090e"/></a>
+<a href="https://github.com/VivekShukla-2504/Certchain-2.0"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+</td>
+</tr>
+
+<!-- 7. NoticeIQ Campus Placement Notice Extractor -->
+<tr>
+<td>
+<strong>📄 NoticeIQ Extractor (v1.1)</strong><br>
+<em>Hybrid AI Document Parser</em>
+</td>
+<td>
+• Converts messy campus placement notices (<code>.txt</code>, <code>.docx</code>, <code>.pdf</code>) into <strong>15-key structured JSON &amp; Excel-ready CSV</strong> with explicit missing-value flags.<br>
+• Combines <strong>Gemini 3.5 Flash-Lite</strong>, Pydantic validation, and deterministic Python grounding rules.<br>
+• Batch upload web UI (Starlette/Uvicorn) backed by a <strong>33-test pytest CI suite</strong>.
+</td>
+<td>
+<code>Python</code> <code>Starlette</code> <code>Gemini API</code> <code>Pydantic</code> <code>Pytest CI</code><br><br>
+<a href="https://synkup-deploy-ai-vivek-shukla.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=render&logoColor=07090e"/></a>
+<a href="https://github.com/VivekShukla-2504/synkup-deploy-ai-vivek-shukla"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+</td>
+</tr>
+
+<!-- 8. AdPulse Advertising Analytics -->
+<tr>
+<td>
+<strong>📣 AdPulse BI Dashboard</strong><br>
+<em>Advertising &amp; Revenue Intelligence</em>
+</td>
+<td>
+• Interactive 2-page <strong>Microsoft Power BI</strong> dashboard engineered with <strong>Power Query ETL</strong> and custom <strong>DAX</strong> measures.<br>
+• Tracks Total Revenue, Cost, Profit, CTR, CPC, ROAS, and Conversion Rate with dynamic slicers.<br>
+• Enables banner, placement, and campaign ROI optimization across monthly trends.
+</td>
+<td>
+<code>Power BI</code> <code>DAX</code> <code>Power Query</code> <code>ETL</code> <code>KPI Analytics</code><br><br>
+<a href="https://github.com/VivekShukla-2504/AdPulse-Advertising-Analytics"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+</td>
+</tr>
+
+<!-- 9. PyTest API Automation Framework -->
+<tr>
+<td>
+<strong>🧪 PyTest API Automation</strong><br>
+<em>Modular SDET / QA Framework</em>
+</td>
+<td>
+• Layered REST API automation wrapping <code>requests.Session</code> pooling with masked logging and leak-free auth fixtures.<br>
+• Enforces <strong>JSON Schema Draft 7</strong> contract caching, data-driven parametrization, and SLA latency checks.<br>
+• Parallel runs via <code>pytest-xdist</code> with archived <code>pytest-html</code> reports in GitHub Actions CI.
+</td>
+<td>
+<code>Python</code> <code>Pytest</code> <code>Requests</code> <code>JSON Schema</code> <code>GitHub Actions</code><br><br>
+<a href="https://github.com/VivekShukla-2504/Pytest-API-Automation"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+</td>
+</tr>
+
+<!-- 10. WaterGuard IoT Leakage SCADA -->
+<tr>
+<td>
+<strong>💧 WaterGuard IoT SCADA</strong><br>
+<em>Embedded Water Leakage Monitor</em>
+</td>
+<td>
+• Arduino UNO (<code>ATmega328P</code>) + LM393 sensor firmware with non-blocking <code>millis()</code> timing, 50ms debounce &amp; <code>PROGMEM</code> NDJSON telemetry.<br>
+• Node.js <code>serialport</code> → WebSocket bridge streaming live data to a zero-dependency SCADA dashboard.<br>
+• Features Canvas 2D oscilloscope, inline SVG digital twin &amp; Web Audio API emergency siren.
+</td>
+<td>
+<code>Embedded C++</code> <code>Arduino UNO</code> <code>PlatformIO</code> <code>Node.js</code> <code>WebSockets</code><br><br>
+<a href="https://github.com/VivekShukla-2504/Water-Leakage-Detection-System"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
 </td>
 </tr>
 
