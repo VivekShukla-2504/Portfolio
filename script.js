@@ -453,36 +453,178 @@ document.addEventListener("DOMContentLoaded", () => {
             github: "https://github.com/VivekShukla-2504/ResearchAI-",
             demo: "https://research-ai-opal-two.vercel.app/"
         },
-        "certchain": {
-            title: "🔒 CertChain – Cryptographic Credential Verification",
-            badge: "⛓️ Web3 & Blockchain Security",
-            status: "Live Sepolia Smart Contract",
+        "noticeiq": {
+            title: "📄 NoticeIQ – Hybrid AI Campus Placement Extractor",
+            badge: "🤖 Hybrid AI & Document Extraction",
+            status: "Live Production Platform (v1.1)",
             metrics: [
-                { label: "Consensus Layer", value: "Ethereum (EVM / Sepolia)" },
-                { label: "Tamper Proofing", value: "SHA-256 Hash Anchoring" },
-                { label: "Decentralized Storage", value: "IPFS Backup Network" }
+                { label: "Output Schema", value: "15 Verified JSON Keys" },
+                { label: "Test Suite", value: "33 Passed • CI Active" },
+                { label: "Formats Supported", value: ".txt • .docx • .pdf" }
             ],
-            pipeline: `[University / Issuer Generates Verified Academic Certificate]
-                           │
-                           ▼
-[SHA-256 Cryptographic Hash Computed & Signed by Institution Key]
-                           │
-                           ▼
- [Solidity Smart Contract Records Hash & Issuer Identity On-Chain]
-                           │
-                           ▼
-[Certificate Metadata & Encrypted Asset Archived to IPFS Network]
-                           │
-                           ▼
-[Public Verification Portal: Scan QR Code / Upload PDF ➔ Instant Trust]`,
+            pipeline: `[Messy Campus Placement Notice: .txt / .docx / .pdf]
+                         │
+                         ▼
+   [Stage 1: Deterministic Input Validation & Size Gate (≤ 40k chars)]
+                         │
+                         ▼
+ [Stage 2: Gemini 3.5 Flash-Lite Extraction + Compact Grounding Prompt]
+                         │
+                         ▼
+ [Stage 3: Fence Stripping + Pydantic Schema Normalization (15 Keys)]
+                         │
+                         ▼
+   [Stage 4: Deterministic Flag Engine & Regex URL Fallback]
+   ├── salary_missing | missing_application_deadline
+   └── conditional_fte_offer | unresolved_link_placeholder
+                         │
+                         ▼
+[Starlette/Uvicorn API ──► Responsive Light/Dark UI & Excel-Ready CSV]`,
             decisions: [
-                "<strong>Immutable On-Chain Proof of Existence:</strong> Cryptographic SHA-256 fingerprint anchored directly on the Ethereum blockchain, making diploma forgery mathematically impossible.",
-                "<strong>Gas-Optimized Smart Contract:</strong> Minimized storage footprint by committing hashes and timestamps rather than raw document binaries.",
-                "<strong>Instant Zero-Friction Verification:</strong> One-click public verification via certificate hash or QR code scan without requiring a crypto wallet for verifiers."
+                "<strong>Hybrid Rule + LLM Grounding:</strong> Delegates prose understanding to Gemini 3.5 Flash-Lite while keeping schema completeness, missing-value flags, and explicit URL fallbacks deterministic in Python so nothing is silently hallucinated.",
+                "<strong>Strict Schema Enforcement:</strong> Normalizes every output into all 15 required placement keys (stipend, CTC, bond, conditional FTE, deadline vs onboarding date, eligibility) using Pydantic validation.",
+                "<strong>Automated Evals & CI:</strong> Backed by a scored eval set (<code>evals/score.py</code>) and GitHub Actions running <code>pytest -v</code> on every push with zero API quota required for unit/contract tests.",
+                "<strong>Batch-Ready Web UI:</strong> Starlette/Uvicorn server supports single and batch uploads of PDF, Word, and text notices with Light/Dark responsive UI and one-click CSV export."
             ],
-            stack: ["Solidity", "Hardhat", "Ethers.js", "React", "Node.js", "IPFS", "AES-256"],
-            github: "https://github.com/VivekShukla-2504/CERTCHAIN",
-            demo: "https://certchain-puce.vercel.app/"
+            stack: ["Python", "Starlette", "Uvicorn", "Gemini API", "Pydantic", "Pytest", "GitHub Actions", "HTML/CSS/JS"],
+            github: "https://github.com/VivekShukla-2504/synkup-deploy-ai-vivek-shukla",
+            demo: "https://synkup-deploy-ai-vivek-shukla.onrender.com"
+        },
+        "adpulse": {
+            title: "📣 AdPulse – Advertising Performance & Revenue Intelligence",
+            badge: "📊 BI & Marketing Analytics",
+            status: "Interactive 2-Page Power BI Report",
+            metrics: [
+                { label: "Core KPIs", value: "CTR • CPC • ROAS • CVR" },
+                { label: "Report Pages", value: "2 Interactive Dashboards" },
+                { label: "BI Engine", value: "Power Query + DAX" }
+            ],
+            pipeline: `[Raw Advertising Campaign CSV Dataset]
+                     │
+                     ▼
+ [Power Query ETL: Deduplication, Null 'Unknown' Imputation, Typing]
+                     │
+                     ▼
+       [DAX Semantic Calculation Layer]
+  ├── CTR = (Clicks / Displays) × 100
+  ├── CPC = Total Cost / Clicks
+  ├── ROAS = Total Revenue / Total Cost
+  ├── Conversion Rate = (Conversions / Clicks) × 100
+  └── Net Profit = Total Revenue − Total Cost
+                     │
+                     ▼
+[Page 1: Executive Overview]  ◄──►  [Page 2: Campaign Optimization]
+  (Monthly Trends, Revenue/Placement)  (Reach vs Clicks, Banner ROI)`,
+            decisions: [
+                "<strong>Clean Analytical Data Preparation:</strong> Used Power Query to strip empty columns, eliminate duplicate rows, standardize data types, and classify missing placement records as <code>Unknown</code> rather than dropping revenue.",
+                "<strong>Dynamic DAX Measure Architecture:</strong> Modeled CTR, CPC, ROAS, Profit, and Conversion Rate as dynamic measures so every visual recalculates accurately under any Month or Campaign slicer combination.",
+                "<strong>Actionable Two-Page Layout:</strong> Separated high-level executive P&L tracking from granular campaign/banner efficiency diagnostics for fast stakeholder decision-making."
+            ],
+            stack: ["Microsoft Power BI", "DAX", "Power Query", "ETL Cleaning", "Data Modeling", "KPI Reporting"],
+            github: "https://github.com/VivekShukla-2504/AdPulse-Advertising-Analytics",
+            demo: null
+        },
+        "pytest-api": {
+            title: "🧪 PyTest API Automation Framework",
+            badge: "🧪 SDET & QA Engineering",
+            status: "CI/CD Verified Test Framework",
+            metrics: [
+                { label: "Architecture", value: "Layered Client + Fixtures" },
+                { label: "Contract Check", value: "JSON Schema Draft 7" },
+                { label: "Execution", value: "Parallel (pytest-xdist)" }
+            ],
+            pipeline: `[External JSON Datasets (test_data/)] + [JSON Schemas (schemas/)]
+                         │
+                         ▼
+       [Pytest Fixtures (conftest.py) & Settings Loader]
+  ├── Session-scoped Auth Token Fixture
+  └── Function-scoped Authenticated APIClient (leak prevention)
+                         │
+                         ▼
+    [APIClient Wrapper (requests.Session Connection Pooling)]
+  ├── Masked Credential Logging & Automatic Header/Cookie Purge
+  └── Positive / Negative / Boundary / CRUD Parameterized Suites
+                         │
+                         ▼
+[Reusable Assertions (Status, SLA, Types) + Cached Schema Validator]
+                         │
+                         ▼
+ [Self-Contained pytest-html Report Artifact via GitHub Actions CI]`,
+            decisions: [
+                "<strong>Layered Separation of Concerns:</strong> Isolated HTTP session management (<code>utils/api_client.py</code>), environment config, test datasets, Draft 7 schemas, and assertions so API changes never cascade across test files.",
+                "<strong>Zero-Leak Auth Lifecycle:</strong> Combined session-scoped token acquisition with function-scoped client teardown to prevent stale cookie or header pollution between parallel tests.",
+                "<strong>In-Memory Schema Caching:</strong> Compiled and cached JSON Schema validators to enforce strict API response contracts with minimal overhead during <code>pytest-xdist</code> parallel runs.",
+                "<strong>Automated CI Artifacts:</strong> GitHub Actions executes the suite on every push/PR and archives self-contained <code>pytest-html</code> execution reports with collapsible failure traces."
+            ],
+            stack: ["Python", "Pytest", "Requests", "JSON Schema", "pytest-xdist", "pytest-html", "python-dotenv", "GitHub Actions"],
+            github: "https://github.com/VivekShukla-2504/Pytest-API-Automation",
+            demo: null
+        },
+        "waterguard": {
+            title: "💧 WaterGuard – Smart Water Leakage Detection & SCADA",
+            badge: "🔌 IoT & Embedded Systems",
+            status: "Offline-Ready Real-Time SCADA",
+            metrics: [
+                { label: "MCU / Bus", value: "ATmega328P • 9600 UART" },
+                { label: "Firmware Timing", value: "Non-blocking millis()" },
+                { label: "UI Dependencies", value: "Zero External Frameworks" }
+            ],
+            pipeline: `[LM393 Moisture Sensor + Interdigitated Water Probe]
+                         │
+                         ▼
+   [Arduino UNO (ATmega328P) — Embedded C++ / PlatformIO]
+  ├── 50ms Software Debounce + Non-Blocking millis() Loop
+  └── PROGMEM F() Macro Emitting NDJSON over USB UART (9600 8N1)
+                         │
+                         ▼
+ [Node.js Middleware Bridge (serialport + ReadlineParser + ws)]
+                         │
+                         ▼
+     [Zero-Bloat SCADA Dashboard (HTML5 + CSS3 + Vanilla JS)]
+  ├── WebSocket Live Feed (ws://127.0.0.1:8080)
+  ├── Canvas 2D 35-Point Digital Storage Oscilloscope (Pin D2)
+  ├── Inline SVG Digital Twin Probe (Droplets + Spark States)
+  └── Web Audio API Live Siren (880Hz Sawtooth + 3Hz LFO)`,
+            decisions: [
+                "<strong>Non-Blocking Memory-Safe Firmware:</strong> Avoided <code>delay()</code> entirely via <code>millis()</code> scheduling and stored NDJSON format strings in Flash using <code>F()</code>/<code>PROGMEM</code> to protect the ATmega328P's 2 KB SRAM.",
+                "<strong>Resilient Serial-to-WebSocket Bridge:</strong> Node.js middleware auto-detects the COM port, parses newline-delimited JSON frames, and broadcasts real-time telemetry to connected dashboards over localhost WebSockets.",
+                "<strong>Zero-Dependency Offline SCADA UI:</strong> Engineered without React, Bootstrap, or CDNs — leveraging native Canvas 2D for oscilloscope rendering, inline SVG for the digital twin probe, Web Audio API for synthetic emergency sirens, and one-click JSON audit log export."
+            ],
+            stack: ["Embedded C++", "Arduino UNO", "PlatformIO", "Node.js", "serialport", "WebSockets (ws)", "HTML5 Canvas", "Web Audio API"],
+            github: "https://github.com/VivekShukla-2504/Water-Leakage-Detection-System",
+            demo: null
+        },
+        "certchain": {
+            title: "🔒 CertChain 2.0 – Cryptographic Credential Verification",
+            badge: "⛓️ Web3 & Blockchain Security",
+            status: "Live v2.0 Verification Platform",
+            metrics: [
+                { label: "Consensus Layer", value: "Ethereum (EVM / Hardhat)" },
+                { label: "Tamper Proofing", value: "SHA-256 + AES-256-GCM" },
+                { label: "Governance", value: "RBAC + Approval Gate" }
+            ],
+            pipeline: `[Approved Institution (RBAC: Admin / Issuer / Reviewer)]
+                           │
+                           ▼
+[Upload PDF or Generate Official PDF (10-Min Signed Preview Token)]
+                           │
+                           ▼
+[SHA-256 Hash Anchored On-Chain via Solidity Smart Contract]
+                           │
+                           ▼
+[AES-256-GCM Encrypted PDF Backup Pinned to IPFS (Pinata/Kubo)]
+                           │
+                           ▼
+[Public Portal: QR Scan / Exact PDF Upload ➔ Privacy-Controlled Check]`,
+            decisions: [
+                "<strong>Institution Governance & Live RBAC:</strong> v2.0 adds optional platform-admin approval for new institution signups and per-request MongoDB checks for <code>admin</code>, <code>issuer</code>, and read-only <code>reviewer</code> roles so suspensions take effect immediately.",
+                "<strong>Immutable On-Chain Proof + Privacy Controls:</strong> Anchors SHA-256 hashes on Ethereum while giving institutions configurable public privacy settings (hiding roll numbers or grades by default) and CSV-exportable audit histories.",
+                "<strong>Encrypted IPFS Recovery Pipeline:</strong> PDFs are encrypted with AES-256-GCM server-side before pinning to IPFS; authorized downloads decrypt and verify the original SHA-256 hash automatically.",
+                "<strong>Tamper-Evident Signed Preview Tokens:</strong> Generated certificate previews are bound to the issuing institution for 10 minutes — any edit invalidates the preview token before on-chain issuance."
+            ],
+            stack: ["Solidity", "Hardhat", "Ethers.js", "React", "Node.js", "MongoDB", "IPFS", "AES-256-GCM"],
+            github: "https://github.com/VivekShukla-2504/Certchain-2.0",
+            demo: "https://certchain-2-0.vercel.app/"
         }
     };
 
@@ -636,7 +778,7 @@ document.addEventListener("DOMContentLoaded", () => {
         { id: "nav-home", title: "Home — Introduction & Highlights", group: "Navigation", icon: "🏠", badge: "Jump", action: () => scrollToSection("#home") },
         { id: "nav-about", title: "About — Background, Education & Mindset", group: "Navigation", icon: "👤", badge: "Jump", action: () => scrollToSection("#about") },
         { id: "nav-skills", title: "Skills — Full-Stack, AI, Databases & Cloud", group: "Navigation", icon: "⚡", badge: "Jump", action: () => scrollToSection("#skills") },
-        { id: "nav-projects", title: "Projects — 14 Categorized Engineering Systems", group: "Navigation", icon: "🚀", badge: "Jump", action: () => scrollToSection("#projects") },
+        { id: "nav-projects", title: "Projects — 18 Categorized Engineering Systems", group: "Navigation", icon: "🚀", badge: "Jump", action: () => scrollToSection("#projects") },
         { id: "nav-experience", title: "Experience — JNU Full-Stack Trainee", group: "Navigation", icon: "💼", badge: "Jump", action: () => scrollToSection("#experience") },
         { id: "nav-education", title: "Education — MCA @ JNU & B.Sc. @ ECC", group: "Navigation", icon: "🎓", badge: "Jump", action: () => scrollToSection("#education") },
         { id: "nav-coding", title: "Coding Profiles & FAANG DSA Mastery (Java)", group: "Navigation", icon: "🧩", badge: "Jump", action: () => scrollToSection("#coding") },
@@ -662,11 +804,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Architecture Deep Dives
         { id: "arch-ai-support", title: "Architecture: AI Customer Support Agent (LangGraph)", group: "Architecture Deep Dives", icon: "🛡️", badge: "Deep Dive", action: () => openArchitectureModal("ai-support") },
+        { id: "arch-noticeiq", title: "Architecture: NoticeIQ Campus Notice Extractor (Gemini)", group: "Architecture Deep Dives", icon: "📄", badge: "Deep Dive", action: () => openArchitectureModal("noticeiq") },
         { id: "arch-insurance", title: "Architecture: Insurance Risk & Actuarial Platform", group: "Architecture Deep Dives", icon: "📈", badge: "Deep Dive", action: () => openArchitectureModal("insurance") },
+        { id: "arch-adpulse", title: "Architecture: AdPulse Power BI Analytics Dashboard", group: "Architecture Deep Dives", icon: "📣", badge: "Deep Dive", action: () => openArchitectureModal("adpulse") },
         { id: "arch-gen-ai", title: "Architecture: Gen-AI Evaluation Platform (Gemini 2.5)", group: "Architecture Deep Dives", icon: "💡", badge: "Deep Dive", action: () => openArchitectureModal("gen-ai") },
         { id: "arch-transitops", title: "Architecture: TransitOps Fleet Platform (React 19)", group: "Architecture Deep Dives", icon: "🚛", badge: "Deep Dive", action: () => openArchitectureModal("transitops") },
         { id: "arch-research-ai", title: "Architecture: ResearchPaper AI (41k arXiv TF-IDF)", group: "Architecture Deep Dives", icon: "📚", badge: "Deep Dive", action: () => openArchitectureModal("research-ai") },
-        { id: "arch-certchain", title: "Architecture: CertChain Blockchain Verification (Solidity)", group: "Architecture Deep Dives", icon: "🔒", badge: "Deep Dive", action: () => openArchitectureModal("certchain") },
+        { id: "arch-certchain", title: "Architecture: CertChain 2.0 Blockchain Verification (Solidity)", group: "Architecture Deep Dives", icon: "🔒", badge: "Deep Dive", action: () => openArchitectureModal("certchain") },
+        { id: "arch-pytest-api", title: "Architecture: PyTest API Automation Framework (SDET/CI)", group: "Architecture Deep Dives", icon: "🧪", badge: "Deep Dive", action: () => openArchitectureModal("pytest-api") },
+        { id: "arch-waterguard", title: "Architecture: WaterGuard IoT Leakage SCADA (Arduino/WS)", group: "Architecture Deep Dives", icon: "💧", badge: "Deep Dive", action: () => openArchitectureModal("waterguard") },
 
         // Profiles & External Links
         { id: "ext-leetcode", title: "LeetCode Profile (@Vivek_Shukla_25 — 400+ Solved)", group: "Profiles & Proof of Work", icon: "🟡", badge: "External", action: () => window.open("https://leetcode.com/u/Vivek_Shukla_25/", "_blank") },
@@ -913,7 +1059,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 appendTerminalOutput(`
 <strong>Vivek Shukla</strong> — Software Development Engineer &amp; AI Builder
 • 🎓 MCA Scholar at <strong>Jawaharlal Nehru University (JNU)</strong>, New Delhi [CGPA: 8.78]
-• 🚀 15+ Engineering Systems Built across Autonomous AI, Full-Stack MERN, FinTech &amp; Web3
+• 🚀 18+ Engineering Systems Built across Autonomous AI, Full-Stack MERN, FinTech, Web3, QA &amp; IoT
 • 🧩 400+ Algorithmic Problems solved in Java across LeetCode &amp; GFG
 • 📍 Based in New Delhi, India • Open for SDE &amp; AI Engineering Opportunities
                 `);
@@ -936,12 +1082,16 @@ document.addEventListener("DOMContentLoaded", () => {
                 appendTerminalOutput(`
 <strong style="color: var(--accent1);">Flagship Production Projects:</strong>
   1. <strong>AI Customer Support Agent</strong> — LangGraph autonomous deterministic refund workflow with SSE stream
-  2. <strong>Gen-AI Interview Platform</strong> — Multi-topic adaptive evaluation powered by Gemini 2.5 Flash
-  3. <strong>Insurance Risk &amp; Actuarial Engine</strong> — Pure NumPy loss-cost &amp; credibility rating platform
-  4. <strong>TransitOps Smart Fleet</strong> — Enterprise dispatch state machine &amp; logistics monitoring
-  5. <strong>ResearchPaper AI</strong> — 41k arXiv paper recommender over 150k TF-IDF sparse features
-  6. <strong>CertChain</strong> — Ethereum smart contract for tamper-proof academic credential verification
-<em>Tip: Type <span class="term-hl">'arch ai-support'</span> or <span class="term-hl">'arch insurance'</span> to inspect system blueprints.</em>
+  2. <strong>NoticeIQ</strong> — Hybrid AI campus placement notice extractor (.txt/.docx/.pdf → 15-key JSON/CSV)
+  3. <strong>Gen-AI Interview Platform</strong> — Multi-topic adaptive evaluation powered by Gemini 2.5 Flash
+  4. <strong>Insurance Risk &amp; Actuarial Engine</strong> — Pure NumPy loss-cost &amp; credibility rating platform
+  5. <strong>AdPulse Advertising Analytics</strong> — 2-page Power BI / DAX revenue &amp; ROAS intelligence dashboard
+  6. <strong>TransitOps Smart Fleet</strong> — Enterprise dispatch state machine &amp; logistics monitoring
+  7. <strong>ResearchPaper AI</strong> — 41k arXiv paper recommender over 150k TF-IDF sparse features
+  8. <strong>CertChain 2.0</strong> — Ethereum smart contract with RBAC governance &amp; encrypted IPFS backups
+  9. <strong>PyTest API Automation Framework</strong> — Layered SDET contract testing suite with CI HTML reports
+ 10. <strong>WaterGuard IoT SCADA</strong> — Arduino UNO + WebSocket real-time water leakage monitor
+<em>Tip: Type <span class="term-hl">'arch noticeiq'</span> or <span class="term-hl">'arch waterguard'</span> to inspect system blueprints.</em>
                 `);
                 break;
 
@@ -949,13 +1099,13 @@ document.addEventListener("DOMContentLoaded", () => {
             case "deepdive":
                 if (!arg) {
                     playErrorSound();
-                    appendTerminalOutput("⚠️ Usage: arch &lt;project-key&gt;. Available keys: <span class='term-hl'>ai-support</span>, <span class='term-hl'>insurance</span>, <span class='term-hl'>gen-ai</span>, <span class='term-hl'>transitops</span>, <span class='term-hl'>research-ai</span>, <span class='term-hl'>certchain</span>", false, true);
+                    appendTerminalOutput("⚠️ Usage: arch &lt;project-key&gt;. Available keys: <span class='term-hl'>ai-support</span>, <span class='term-hl'>noticeiq</span>, <span class='term-hl'>insurance</span>, <span class='term-hl'>adpulse</span>, <span class='term-hl'>gen-ai</span>, <span class='term-hl'>transitops</span>, <span class='term-hl'>research-ai</span>, <span class='term-hl'>certchain</span>, <span class='term-hl'>pytest-api</span>, <span class='term-hl'>waterguard</span>", false, true);
                 } else if (ARCHITECTURE_DATA[arg]) {
                     closeTerminal();
                     openArchitectureModal(arg);
                 } else {
                     playErrorSound();
-                    appendTerminalOutput(`⚠️ Unknown project key '${escapeHTML(arg)}'. Try: ai-support, insurance, gen-ai, transitops, research-ai, certchain`, false, true);
+                    appendTerminalOutput(`⚠️ Unknown project key '${escapeHTML(arg)}'. Try: ai-support, noticeiq, insurance, adpulse, gen-ai, transitops, research-ai, certchain, pytest-api, waterguard`, false, true);
                 }
                 break;
 
@@ -2087,10 +2237,14 @@ document.addEventListener("DOMContentLoaded", () => {
         const projectHoverMap = {
             "card-research-ai": "universe",
             "card-ai-support": "neural",
+            "card-noticeiq": "neural",
             "card-gen-ai": "neural",
             "card-insurance": "quant",
+            "card-adpulse": "quant",
             "card-transitops": "cyber",
-            "card-certchain": "cyber"
+            "card-certchain": "cyber",
+            "card-pytest-api": "cyber",
+            "card-waterguard": "cyber"
         };
 
         Object.keys(projectHoverMap).forEach(cardId => {
